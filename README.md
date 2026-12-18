@@ -4,7 +4,7 @@ A texturepack made by FyreofShadow for Gregtech: New Horizons, combining some ol
 
 # THIS REPO AND README ARE A WORK IN PROGRESS.
 
-For now, download the pack using the Code => Download as ZIP feature (if there's anything there). This will most likely need to be unzipped and rezipped from what I've heard.
+Download the pack .zip from the "Releases" panel. This pack can in theory work on top of other ones like modernity, but there are many things missing still so a few things will look out of place.
 
 # Credits
 
